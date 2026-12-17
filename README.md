@@ -12,7 +12,7 @@ I build interactive web demos, AI agent workflows, and custom tools where sharp 
 ⚡ Vibe coding • Interactive UI • AI agents & automation
 ⚙️ Codex • Antigravity • Claude Code • custom skills
 🎨 GPT Image • Remotion • UI design systems • motion web
-🤖 Interactive demos • Telegram / MAX bots • mini-admins
+🤖 Interactive demos • Telegram • mini-admins
 </pre>
 
 <p>
