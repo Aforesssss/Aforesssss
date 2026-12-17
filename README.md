@@ -19,7 +19,6 @@ I build interactive web demos, AI agent workflows, and custom tools where sharp 
   <a href="https://github.com/Aforesssss/demos"><img src="./assets/skills/ui-demos.svg" height="29" alt="Interactive UI"></a>
   <img src="./assets/skills/agents.svg" height="29" alt="AI Agents">
   <img src="./assets/skills/skills.svg" height="29" alt="Custom Skills">
-  <img src="./assets/skills/bots.svg" height="29" alt="TG & MAX Bots">
   <img src="./assets/skills/remotion.svg" height="29" alt="Remotion">
 </p>
 
