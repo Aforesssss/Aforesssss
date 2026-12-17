@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="30" viewBox="0 0 128 30" role="img" aria-label="Custom Skills">
-  <rect x=".5" y=".5" width="127" height="29" rx="7.5" fill="#101218" stroke="#262936"/>
-  <g transform="translate(9 7) scale(0.6667)" fill="none" stroke="#D4A853" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="30" viewBox="0 0 118 30" role="img" aria-label="Custom Skills">
+  <rect x=".5" y=".5" width="117" height="29" rx="7.5" fill="#101218" stroke="#262936"/>
+  <g transform="translate(8 7) scale(0.6667)" fill="none" stroke="#D4A853" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="4 17 10 11 4 5"/>
     <line x1="12" y1="19" x2="20" y2="19"/>
   </g>
-  <text x="32" y="19.3" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Custom Skills</text>
+  <text x="30" y="19.3" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Custom Skills</text>
 </svg>

@@ -4,7 +4,7 @@
 
 **Interactive UI builder, AI agent architect, and automation creator.**
 
-I build interactive web experiences, agent workflows, and custom tools<br>where sharp visual craft meets working systems that actually ship.
+I build interactive web demos, AI agent workflows, and custom tools where sharp visual craft meets systems that actually ship.
 
 **AI-accelerated build. Human taste.**
 
@@ -20,16 +20,16 @@ I build interactive web experiences, agent workflows, and custom tools<br>where 
   <img src="./assets/skills/ai-agents.svg" height="30" alt="AI Agents">
   <img src="./assets/skills/custom-skills.svg" height="30" alt="Custom Skills">
   <img src="./assets/skills/tg-bots.svg" height="30" alt="TG & MAX Bots">
-  <img src="./assets/skills/motion-visuals.svg" height="30" alt="Remotion & Visuals">
+  <img src="./assets/skills/motion-visuals.svg" height="30" alt="Remotion">
 </p>
 
 <br clear="right">
 
 ### 🌙 Outside the terminal
 
-Into dark aesthetic art, clean interfaces, cinematic visuals, and turning rough ideas<br>into fast, clickable prototypes that people actually enjoy using.
+Into dark aesthetic art, clean interfaces, cinematic visuals, and turning rough ideas into fast, clickable prototypes that people actually enjoy using.
 
-🇷🇺 Native Russian speaker. Working in Russian and English.
+🌐 Native Russian speaker. Working in Russian and English.
 
 <br>
 

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="138" height="30" viewBox="0 0 138 30" role="img" aria-label="TG &amp; MAX Bots">
-  <rect x=".5" y=".5" width="137" height="29" rx="7.5" fill="#101218" stroke="#262936"/>
-  <g transform="translate(9 7) scale(0.6667)" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="30" viewBox="0 0 128 30" role="img" aria-label="TG &amp; MAX Bots">
+  <rect x=".5" y=".5" width="127" height="29" rx="7.5" fill="#101218" stroke="#262936"/>
+  <g transform="translate(8 7) scale(0.6667)" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M22 2 11 13"/>
     <path d="m22 2-7 20-4-9-9-4Z"/>
   </g>
-  <text x="32" y="19.3" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">TG &amp; MAX Bots</text>
+  <text x="30" y="19.3" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">TG &amp; MAX Bots</text>
 </svg>
