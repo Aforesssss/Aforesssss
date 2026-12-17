@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-label="AI Agents">
-  <rect x=".5" y=".5" width="95" height="29" rx="7.5" fill="#101218" stroke="#262936"/>
-  <g transform="translate(8 7) scale(0.6667)" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="4" y="4" width="16" height="16" rx="2"/>
-    <rect x="9" y="9" width="6" height="6"/>
-    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
-  </g>
-  <text x="30" y="19.3" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">AI Agents</text>
-</svg>

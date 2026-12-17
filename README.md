@@ -1,4 +1,4 @@
-<img src="./assets/profile-art.jpg" width="27%" align="right" alt="Afores dark anime noir portrait">
+<img src="./assets/afores-art.jpg" width="27%" align="right" alt="Afores dark anime art">
 
 ### 👋 Hi, I'm Afores
 
@@ -16,11 +16,11 @@ I build interactive web demos, AI agent workflows, and custom tools where sharp 
 </pre>
 
 <p>
-  <a href="https://github.com/Aforesssss/demos"><img src="./assets/skills/interactive-demos.svg" height="30" alt="Interactive Demos"></a>
-  <img src="./assets/skills/ai-agents.svg" height="30" alt="AI Agents">
-  <img src="./assets/skills/custom-skills.svg" height="30" alt="Custom Skills">
-  <img src="./assets/skills/tg-bots.svg" height="30" alt="TG & MAX Bots">
-  <img src="./assets/skills/motion-visuals.svg" height="30" alt="Remotion">
+  <a href="https://github.com/Aforesssss/demos"><img src="./assets/skills/ui-demos.svg" height="29" alt="Interactive UI"></a>
+  <img src="./assets/skills/agents.svg" height="29" alt="AI Agents">
+  <img src="./assets/skills/skills.svg" height="29" alt="Custom Skills">
+  <img src="./assets/skills/bots.svg" height="29" alt="TG & MAX Bots">
+  <img src="./assets/skills/remotion.svg" height="29" alt="Remotion">
 </p>
 
 <br clear="right">
