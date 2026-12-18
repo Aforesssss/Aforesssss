@@ -16,7 +16,7 @@ I build interactive web demos, AI agent workflows, and custom tools where sharp 
 </pre>
 
 <p>
-  <a href="https://github.com/Aforesssss/demos"><img src="./assets/skills/ui-demos.svg" height="29" alt="Interactive UI"></a>
+  <a href="https://aforesssss.github.io/demos/"><img src="./assets/skills/ui-demos.svg" height="29" alt="Interactive UI"></a>
   <img src="./assets/skills/agents.svg" height="29" alt="AI Agents">
   <img src="./assets/skills/skills.svg" height="29" alt="Custom Skills">
   <img src="./assets/skills/remotion.svg" height="29" alt="Remotion">
@@ -36,7 +36,7 @@ Into dark aesthetic art, clean interfaces, cinematic visuals, and turning rough 
   <a href="https://t.me/Afores5"><img src="./assets/buttons/telegram.svg" height="28" alt="Telegram"></a>
   <a href="https://x.com/Aforesss"><img src="./assets/buttons/x.svg" height="28" alt="X"></a>
   <a href="https://www.threads.com/@af0nin_sergey"><img src="./assets/buttons/threads.svg" height="28" alt="Threads"></a>
-  <a href="https://github.com/Aforesssss/demos"><img src="./assets/buttons/demos.svg" height="28" alt="Demos"></a>
+  <a href="https://aforesssss.github.io/demos/"><img src="./assets/buttons/demos.svg" height="28" alt="Demos"></a>
 </div>
 
 <!-- This repository powers the public @Aforesssss GitHub profile. -->
